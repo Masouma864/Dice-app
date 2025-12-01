@@ -3,6 +3,7 @@
 A new Flutter project.
 
 ## Getting Started
+<img width="250" height="433" alt="dice-app" src="https://github.com/user-attachments/assets/3f01f68c-e1df-44bf-a72a-acaf55452d54" />
 
 This project is a starting point for a Flutter application.
 
